@@ -89,7 +89,7 @@ oracle-java-programming-senai/
 └── README.md
 ```
 
-## 📚 Módulos e Cursos
+## 📚 Módulo e Curso
 
 - **Java Programming (80h):** aprofundamento em POO, boas práticas de desenvolvimento em Java, manipulação de coleções, tratamento de exceções e preparo voltado à certificação Oracle.
 
