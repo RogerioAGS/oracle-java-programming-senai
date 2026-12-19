@@ -1,6 +1,6 @@
 # Programação Oracle — Java Fundamentals & Java Programming
 
-Repositório com exercícios, desafios práticos e projetos desenvolvidos durante os cursos de aperfeiçoamento profissional **Programação Oracle - Java Programming** (80h) no **SENAI-SP**, com base no currículo da **Oracle Academy**.
+Repositório com exercícios, desafios práticos e projetos desenvolvidos durante os cursos de aperfeiçoamento profissional **Programação Oracle - Java Programming** (80h) no **SENAI-SP/MAUÁ**, com base no currículo da **Oracle Academy**.
 
 ## 🎯 Objetivo
 
@@ -96,7 +96,7 @@ oracle-java-programming-senai/
 ## 🛠️ Tecnologias e Ferramentas
 
 - **Linguagem:** Java (JDK)
-- **Currículo:** Oracle Academy / SENAI-MAUÁ
+- **Currículo:** Oracle Academy / SENAI-SP/MAUÁ
 - **Ambiente e Versionamento:** VS Code / Eclipse, Git e GitHub
 
 # JavaProgramming
