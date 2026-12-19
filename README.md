@@ -1,6 +1,6 @@
 # Programação Oracle — Java Fundamentals & Java Programming
 
-Repositório com exercícios, desafios práticos e projetos desenvolvidos durante os cursos de aperfeiçoamento profissional **Programação Oracle - Java Fundamentals** (80h) e **Programação Oracle - Java Programming** (80h) no **SENAI-SP**, com base no currículo da **Oracle Academy**.
+Repositório com exercícios, desafios práticos e projetos desenvolvidos durante os cursos de aperfeiçoamento profissional **Programação Oracle - Java Programming** (80h) no **SENAI-SP**, com base no currículo da **Oracle Academy**.
 
 ## 🎯 Objetivo
 
@@ -91,13 +91,12 @@ oracle-java-programming-senai/
 
 ## 📚 Módulos e Cursos
 
-- **Java Fundamentals (80h):** fundamentos de lógica, estruturas de controle, sintaxe Java e introdução à orientação a objetos.
 - **Java Programming (80h):** aprofundamento em POO, boas práticas de desenvolvimento em Java, manipulação de coleções, tratamento de exceções e preparo voltado à certificação Oracle.
 
 ## 🛠️ Tecnologias e Ferramentas
 
 - **Linguagem:** Java (JDK)
-- **Currículo:** Oracle Academy / SENAI-SP
+- **Currículo:** Oracle Academy / SENAI-MAUÁ
 - **Ambiente e Versionamento:** VS Code / Eclipse, Git e GitHub
 
 # JavaProgramming
