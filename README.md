@@ -9,15 +9,83 @@ Consolidar a base de lógica de programação, Programação Orientada a Objetos
 ## 🗂️ Estrutura do Repositório
 
 ```text
-oracle-java-trilha-senai/
-├── 01-java-fundamentals/
-│   ├── logica-e-sintaxe/
-│   └── fundamentos-poo/
-├── 02-java-programming/
-│   ├── classes-e-encapsulamento/
-│   ├── heranca-e-polimorfismo/
-│   ├── colecoes-e-excecoes/
-│   └── projetos-praticos/
+oracle-java-programming-senai/
+├── 01-fundamentos-e-logica/
+│   ├── AgeChecker.java
+│   ├── Atividade.java
+│   ├── Atividade1.java
+│   ├── Atividade5.java
+│   ├── CalculadoraIMC.java
+│   ├── CalculadoraSomaSimples.java
+│   ├── Comentario.java
+│   ├── ConversorUnidades.java
+│   ├── Desafio.java
+│   ├── Desafio2.java
+│   ├── InputVariables.java
+│   ├── Main.java
+│   ├── Principal
+│   └── VarTest.java
+├── 02-strings-datas-e-validacao/
+│   ├── AnaliseURL.java
+│   ├── BuscaPalavrasLongas.java
+│   ├── ConstrutorEmail.java
+│   ├── ExtracaoData.java
+│   ├── InversorDePalavras.java
+│   ├── MensagemDePerfil.java
+│   ├── ParsingRegistro.java
+│   ├── ReversaoRecursiva.java
+│   ├── StringOperations.java
+│   └── ValidacaoCodigoNumerico.java
+├── 03-poo-e-padroes/
+│   ├── Aluno.java
+│   ├── AplicacaoConfig.java
+│   ├── AplicacaoDecorator.java
+│   ├── ContaBancaria.java
+│   ├── Forma.java
+│   ├── HerançaArrayLivro.java
+│   ├── Livro.java
+│   ├── Pessoa.java
+│   ├── Retangulo.java
+│   └── Veiculo.java
+├── 04-colecoes/
+│   ├── ExemploArrayList.java
+│   ├── ExemploHashMap.java
+│   ├── ExemploHashSet.java
+│   ├── ListaDeCompras.java
+│   └── TesteArrayList.java
+├── 05-arquivos-e-serializacao/
+│   ├── EscritaDadosBrutos.java
+│   ├── LeituraArquivoSimples.java
+│   ├── NumeradorDeLinhas.java
+│   ├── SerializacaoEDesserializacao.java
+│   ├── UpperCaseWriter.java
+│   └── dados/
+│       ├── dados_brutos.dat
+│       ├── entrada.txt
+│       ├── maiusculo.txt
+│       └── saida_numerada.txt
+├── 06-memoria-e-garbage-collector/
+│   ├── ExAlocacaoMemoria1/
+│   ├── ExAlocacaoMemoria2/
+│   ├── ExAlocacaoMemoria3/
+│   ├── ExCicloDeVidaGC/
+│   └── ExTesteOutOfMemory/
+├── 07-banco-de-dados-jdbc-oracle/
+│   ├── DatabaseConfig.java
+│   ├── infra.data/
+│   ├── ExAtualizacaoSegura/
+│   ├── ExConsultaBasica/
+│   ├── ExPreparedStatementSeguro/
+│   ├── ExTesteDriverOracle/
+│   └── TesteConexao/
+├── 08-projeto-estoque/
+│   ├── br.com.estoque
+│   ├── br.com.estoque2/
+│   ├── Produto.java
+│   ├── ProdutoDAO.java
+│   ├── ProdutoDesafios.java
+│   ├── ProdutoEstoque.java
+│   └── ServicoEstoque.java
 └── README.md
 ```
 
